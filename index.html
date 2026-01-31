@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            background-color: #f7d9d9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 12px;
+            border: 3px solid #ff6b6b;
+            box-shadow: 0 4px 10px rgba(255, 107, 107, 0.35);
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+        }
+
+        .cake {
+            font-size: 50px;
+        }
+
+        .firework {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #ff6b6b;
+            animation: explode 1s infinite;
+        }
+
+        @keyframes explode {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(10);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img src="embeMai.jpg" class="avatar">
+        <h1>Happy Birthday! 🎂</h1>
+        <p>Anh chúc bé sinh nhật vui vẻ nhé! Tuổi mới bé học hành thật tốt nhé.</p>
+        <p><strong>Hà Thị Sao Mai</strong></p>
+        <a href="heart.html" style="
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 25px;
+        background: #ff6b6b;
+        color: white;
+        text-decoration: none;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: bold;
+        box-shadow: 0 5px 15px rgba(255,107,107,0.4);
+        transition: all 0.3s ease;
+    ">
+            Xem tiếp 🎁
+        </a>
+    </div>
+
+    <div class="firework" style="top: 20%; left: 20%;"></div>
+    <div class="firework" style="top: 70%; left: 80%; animation-delay: 0.5s;"></div>
+</body>
+
+</html>
